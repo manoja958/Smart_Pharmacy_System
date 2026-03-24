@@ -1,0 +1,293 @@
+/* ========================= */
+/* GLOBAL */
+/* ========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #6a82fb, #7a5bbf);
+}
+
+/* ========================= */
+/* AUTH PAGE */
+/* ========================= */
+
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 360px;
+  padding: 30px;
+  background: #e5e5e5;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  color: #000;
+}
+
+.login-card h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: #000;
+}
+
+.input-field {
+  width: 100%;
+  padding: 12px;
+  margin: 12px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  background: #f9f9f9;
+  color: #000;
+}
+
+.input-field::placeholder {
+  color: #555;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  background: #ef4444;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.login-btn:hover {
+  background: #dc2626;
+}
+
+.links {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #000;
+}
+
+.links p {
+  margin: 4px 0;
+  cursor: pointer;
+}
+
+/* ========================= */
+/* ADMIN DASHBOARD */
+/* ========================= */
+
+.admin-layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 220px;
+  background: #2c3e50;
+  color: white;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar h2 {
+  margin-bottom: 20px;
+}
+
+.sidebar p {
+  margin: 10px 0;
+  cursor: pointer;
+}
+
+.sidebar p:hover {
+  color: #1abc9c;
+}
+
+.sidebar button {
+  margin-top: auto;
+  padding: 10px;
+  border: none;
+  background: #e74c3c;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+/* MAIN CONTENT */
+.main-content {
+  flex: 1;
+  padding: 20px;
+  background: #f4f6f9;
+  overflow-x: auto;
+}
+
+/* ========================= */
+/* CARDS */
+/* ========================= */
+
+.cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  flex: 1;
+  min-width: 200px;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  text-align: center;
+}
+
+/* ========================= */
+/* TABLE */
+/* ========================= */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background: white;
+}
+
+th {
+  background: #34495e;
+  color: white;
+  padding: 10px;
+}
+
+td {
+  padding: 10px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+
+/* ========================= */
+/* BUTTONS */
+/* ========================= */
+
+.action-btn {
+  margin: 3px;
+  padding: 6px 10px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.approve {
+  background: green;
+  color: white;
+}
+
+.reject {
+  background: red;
+  color: white;
+}
+
+.lock-btn {
+  background: #f59e0b;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 5px;
+}
+
+.unlock-btn {
+  background: #10b981;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 5px;
+}
+
+.delete-btn {
+  background: #ef4444;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 5px;
+}
+
+/* ========================= */
+/* RESPONSIVE */
+/* ========================= */
+
+@media (max-width: 768px) {
+  .sidebar {
+    width: 150px;
+  }
+
+  .cards {
+    flex-direction: column;
+  }
+}
+/* FILTER CONTAINER */
+.filters-container {
+  display: flex;
+  gap: 15px;
+  margin: 20px 0;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* SEARCH INPUT */
+.filter-input {
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  width: 250px;
+  font-size: 14px;
+  outline: none;
+  background: white;
+  color: #000;
+  transition: 0.3s;
+}
+
+.filter-input:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 5px rgba(102, 126, 234, 0.5);
+}
+
+/* SELECT DROPDOWN */
+.filter-select {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background: white;
+  cursor: pointer;
+  font-size: 14px;
+  color: #000;
+  transition: 0.3s;
+}
+
+.filter-select:focus {
+  border-color: #667eea;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .filters-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .filter-input {
+    width: 100%;
+    max-width: 300px;
+  }
+}
+.filter-select:hover,
+.filter-input:hover {
+  border-color: #764ba2;
+}

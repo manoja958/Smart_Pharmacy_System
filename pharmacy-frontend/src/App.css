@@ -1,0 +1,317 @@
+/* ========================= */
+/* GLOBAL RESET */
+/* ========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f4f6f9;
+}
+
+/* ========================= */
+/* AUTH PAGE */
+/* ========================= */
+
+.auth-page {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.login-card {
+  width: 380px;
+  padding: 40px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+/* ========================= */
+/* LAYOUT */
+/* ========================= */
+
+.admin-layout {
+  display: flex;
+  height: 100vh;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+  width: 240px;
+  background: #1e293b;
+  color: white;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar h2 {
+  margin-bottom: 30px;
+}
+
+.sidebar p {
+  margin: 15px 0;
+  cursor: pointer;
+}
+
+.sidebar p:hover {
+  color: #38bdf8;
+}
+
+.sidebar button {
+  margin-top: auto;
+  padding: 10px;
+  border: none;
+  background: #ef4444;
+  color: white;
+  border-radius: 6px;
+}
+
+/* ========================= */
+/* MAIN CONTENT */
+/* ========================= */
+
+.main-content {
+  flex: 1;
+  padding: 40px;
+  overflow-y: auto;
+}
+
+/* ========================= */
+/* PROFILE CENTER FIX */
+/* ========================= */
+
+.content-center {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 40px;
+}
+
+.profile-card {
+  width: 400px;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.profile-card h2 {
+  margin-bottom: 20px;
+  color: #1e293b;
+}
+
+.profile-card p {
+  margin: 10px 0;
+  color: #333;
+}
+
+.profile-card span {
+  font-weight: bold;
+}
+
+/* ========================= */
+/* INPUT + BUTTON */
+/* ========================= */
+
+.input-field {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(to right, #667eea, #764ba2);
+  color: white;
+  border: none;
+  border-radius: 8px;
+}
+
+/* ========================= */
+/* DASHBOARD CARDS */
+/* ========================= */
+
+.cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  flex: 1 1 250px;
+  padding: 20px;
+  background: white;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+/* ========================= */
+/* TABLE */
+/* ========================= */
+
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  margin-top: 30px;
+  border-collapse: collapse;
+  background: white;
+}
+
+th {
+  background: #334155;
+  color: white;
+  padding: 14px;
+}
+
+td {
+  padding: 14px;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+}
+
+/* ========================= */
+/* BUTTONS */
+/* ========================= */
+
+.lock-btn {
+  background: #f59e0b;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 5px;
+}
+
+.unlock-btn {
+  background: #10b981;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 5px;
+}
+
+.delete-btn {
+  background: #ef4444;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 5px;
+}
+
+/* ========================= */
+/* RESPONSIVE */
+/* ========================= */
+
+@media (max-width: 768px) {
+
+  .admin-layout {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+  }
+
+  .sidebar h2 {
+    display: none;
+  }
+
+  .main-content {
+    padding: 20px;
+  }
+
+  .profile-card {
+    width: 100%;
+  }
+}
+/* ========================= */
+/* MAIN CONTENT FIX */
+/* ========================= */
+
+.main-content {
+  flex: 1;
+  padding: 40px;
+  background: #f4f6f9;
+  
+  display: flex;                 /* ✅ center content */
+  flex-direction: column;
+  align-items: center;           /* ✅ horizontal center */
+}
+
+/* ========================= */
+/* CONTENT WRAPPER */
+/* ========================= */
+
+.content-wrapper {
+  width: 100%;
+  max-width: 1000px;             /* ✅ center width */
+}
+
+/* ========================= */
+/* TABLE FIX */
+/* ========================= */
+
+table {
+  width: 100%;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* ========================= */
+/* FILTER FIX */
+/* ========================= */
+
+.filters-container {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  justify-content: center;       /* ✅ center filters */
+  flex-wrap: wrap;
+}
+
+/* ========================= */
+/* PROFILE + FORM CENTER */
+/* ========================= */
+
+.content-center {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.profile-card {
+  width: 400px;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+}
+
+/* ========================= */
+/* FIX CARDS */
+/* ========================= */
+
+.cards {
+  width: 100%;
+  max-width: 1000px;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
